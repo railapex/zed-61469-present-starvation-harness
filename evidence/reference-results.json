@@ -1,0 +1,59 @@
+{
+  "schema": "zed-61469-public-reference-v1",
+  "issue": "https://github.com/zed-industries/zed/issues/61469",
+  "frozen_base": "399258feeaf90ad8a3a208c99221ee87b6452f38",
+  "fixture": {
+    "git_blob": "113198e3c4d65fe7bf9e6f03d4f8fd5d8e3305eb",
+    "sha256": "f5a0efa9f8970a1e5af5152b1c14b461e7f85389a14fbebcea206d79eb899730"
+  },
+  "matched_etw": {
+    "zero_lost_buffers_all_rows": true,
+    "zero_lost_events_all_rows": true,
+    "rows": {
+      "A": {
+        "role": "frozen main",
+        "control_present_hz": 143.951,
+        "key_posted_present_hz": 0.502,
+        "key_posted_input_hz": 59.980,
+        "mouse_posted_present_hz": 7.497,
+        "mouse_posted_input_hz": 985.343,
+        "posted_only_present_hz": 28.743,
+        "strict_pass": false
+      },
+      "C": {
+        "role": "narrow key-handler draw request",
+        "control_present_hz": 142.972,
+        "key_posted_present_hz": 60.720,
+        "key_posted_input_hz": 59.967,
+        "mouse_posted_present_hz": 0.750,
+        "mouse_posted_input_hz": 154.457,
+        "posted_only_present_hz": 0.500,
+        "strict_pass": false
+      },
+      "D": {
+        "role": "rebased pull request 61632",
+        "control_present_hz": 143.975,
+        "key_posted_present_hz": 8.282,
+        "key_posted_input_hz": 59.978,
+        "mouse_posted_present_hz": 10.997,
+        "mouse_posted_input_hz": 3.749,
+        "posted_only_present_hz": 9.248,
+        "strict_pass": false
+      },
+      "I": {
+        "role": "bounded paint and input fairness",
+        "control_present_hz": 144.449,
+        "key_posted_present_hz": 144.054,
+        "key_posted_input_hz": 59.981,
+        "key_posted_max_gap_ms": 8.035,
+        "mouse_posted_present_hz": 143.957,
+        "mouse_posted_input_hz": 999.948,
+        "mouse_posted_max_gap_ms": 8.131,
+        "posted_only_present_hz": 144.208,
+        "posted_only_max_gap_ms": 7.822,
+        "strict_pass": true
+      }
+    }
+  },
+  "privacy": "No ETL, executable, PDB, raw log, memory dump, path inventory, or personal data is included."
+}
