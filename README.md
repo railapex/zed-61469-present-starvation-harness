@@ -79,6 +79,13 @@ immutable commits in the `railapex/zed` fork:
 | D | rebased PR #61632 | `6c4e4bce69b7b4f4aedcd0dcec8eb731a155114a` | `686c441ea87a3ec9b3b0ad9ccade649612a5f7df` |
 | I | bounded paint/input fairness | `0aca89dc1dd26c1d832d9bd4c6b2f8c3a409374b` | `1cb10a5cbfcf5130a8166875eecd569b4d4a4ee1` |
 
+After measurement and human review, Row I's production change was squashed and
+rebased without changing `crates/gpui_windows/src/platform.rs`. The current
+[review branch](https://github.com/zed-industries/zed/compare/main...railapex:review/61469-general)
+is `cf61a7492e940583b9d5b4af4841c0936fa76cfc`; its platform blob remains
+`18eef35b622e2158707f6d6d709750c65c3fe630`. The table retains the measured
+pre-squash commit so every recorded row stays bound to its original provenance.
+
 The evidence commits share fixture Git blob
 `113198e3c4d65fe7bf9e6f03d4f8fd5d8e3305eb` and source SHA-256
 `f5a0efa9f8970a1e5af5152b1c14b461e7f85389a14fbebcea206d79eb899730`.
